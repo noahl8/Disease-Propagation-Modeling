@@ -1,0 +1,14 @@
+.DS_Store
+*.gcda
+*.gcno
+*.gcov
+*.plist
+*.tmp
+Doxyfile
+Icon?
+latex
+my-makefile
+.vscode/
+RunDPM
+TestDPM
+.idea/
